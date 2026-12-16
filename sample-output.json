@@ -1,0 +1,256 @@
+[
+  {
+    "id": "cv.ee:1691974",
+    "url": "https://www.cv.ee/et/vacancy/1691974",
+    "title": "Müügiraamatupidaja",
+    "companyName": "Orkla Accounting Centre OÜ",
+    "confidentialCompany": false,
+    "companyUrl": "https://www.cv.ee/et/employer/14056",
+    "locationLabel": "Tallinn",
+    "city": "Tallinn",
+    "region": "Harjumaa",
+    "postalCode": null,
+    "country": "EE",
+    "remote": "onsite",
+    "employmentType": "temporary",
+    "salaryMin": 2100,
+    "salaryMax": 2100,
+    "salaryCurrency": "EUR",
+    "salaryPeriod": "month",
+    "datePosted": "2026-12-16T05:46:23.043Z",
+    "validThrough": "2027-01-15T23:59:59.999Z",
+    "experienceLevel": null,
+    "industry": "Finance and accounting",
+    "skills": [],
+    "source": "cv.ee",
+    "sourceId": "1691974",
+    "scrapedAt": "2026-12-16T06:35:59.391Z",
+    "employerId": 14056,
+    "recruitmentAgency": null,
+    "dateRenewed": null,
+    "employmentTypes": [
+      "temporary",
+      "full_time"
+    ],
+    "workTimes": [
+      "FIXED_TERM",
+      "FULL_TIME"
+    ],
+    "categories": [
+      "Finance and accounting"
+    ],
+    "keywords": [],
+    "languages": [
+      "en",
+      "et"
+    ],
+    "isQuickApply": false,
+    "suitableForRefugees": false,
+    "viewCount": 35,
+    "searchUrl": "https://www.cv.ee/et/search?limit=20&offset=0&towns%5B0%5D=312&isHourlySalary=false&isRemoteWork=false&isQuickApply=false",
+    "description": "Spordikompensatsioon/tervisekindlustus, lisapuhkusepäevad, ühisüritused, ergonoomiline töökoht, osaline kaugtöö võimalus."
+  },
+  {
+    "id": "cv.ee:1691972",
+    "url": "https://www.cv.ee/et/vacancy/1691972",
+    "title": "Senior Software Engineer (Payments) (m/f/d)",
+    "companyName": "Riverty",
+    "confidentialCompany": false,
+    "companyUrl": "https://www.cv.ee/et/employer/6919",
+    "locationLabel": "Tallinn",
+    "city": "Tallinn",
+    "region": "Harjumaa",
+    "postalCode": null,
+    "country": "EE",
+    "remote": "hybrid",
+    "employmentType": "full_time",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryPeriod": null,
+    "datePosted": "2026-12-16T04:21:40.741Z",
+    "validThrough": "2027-01-16T23:59:59.999Z",
+    "experienceLevel": null,
+    "industry": "Information technology",
+    "skills": [],
+    "source": "cv.ee",
+    "sourceId": "1691972",
+    "scrapedAt": "2026-12-16T06:35:59.391Z",
+    "employerId": 6919,
+    "recruitmentAgency": null,
+    "dateRenewed": null,
+    "employmentTypes": [
+      "full_time"
+    ],
+    "workTimes": [
+      "FULL_TIME"
+    ],
+    "categories": [
+      "Information technology"
+    ],
+    "keywords": [],
+    "languages": [
+      "en"
+    ],
+    "isQuickApply": false,
+    "suitableForRefugees": false,
+    "viewCount": 53,
+    "searchUrl": "https://www.cv.ee/et/search?limit=20&offset=0&towns%5B0%5D=312&isHourlySalary=false&isRemoteWork=false&isQuickApply=false",
+    "description": "Hands-on experience with C# and the .NET framework, with a minimum of 5 years of experience Experience developing, shipping, and maintaining cloud-based applications Good knowledge and experience working with microservices and distributed architectures Strong understanding of RESTful APIs…"
+  },
+  {
+    "id": "cv.ee:1681933",
+    "url": "https://www.cv.ee/et/vacancy/1681933",
+    "title": "Mehaanik-tehnik",
+    "companyName": "DS Smith Packaging Estonia AS",
+    "confidentialCompany": false,
+    "companyUrl": "https://www.cv.ee/et/employer/4804",
+    "locationLabel": "Tallinn",
+    "city": "Tallinn",
+    "region": "Harjumaa",
+    "postalCode": null,
+    "country": "EE",
+    "remote": "onsite",
+    "employmentType": "full_time",
+    "salaryMin": 13,
+    "salaryMax": null,
+    "salaryCurrency": "EUR",
+    "salaryPeriod": "hour",
+    "datePosted": "2026-12-15T21:00:01.272Z",
+    "validThrough": "2026-12-16T23:59:59.999Z",
+    "experienceLevel": null,
+    "industry": "Production and manufacturing",
+    "skills": [],
+    "source": "cv.ee",
+    "sourceId": "1681933",
+    "scrapedAt": "2026-12-16T06:35:59.391Z",
+    "employerId": 4804,
+    "recruitmentAgency": null,
+    "dateRenewed": "2026-12-15T21:00:01.272Z",
+    "employmentTypes": [
+      "full_time"
+    ],
+    "workTimes": [
+      "FULL_TIME_WITH_SHIFTS"
+    ],
+    "categories": [
+      "Production and manufacturing",
+      "Electronics and telecommunications",
+      "Technical and engineering"
+    ],
+    "keywords": [],
+    "languages": [
+      "en",
+      "et"
+    ],
+    "isQuickApply": false,
+    "suitableForRefugees": false,
+    "viewCount": 3864,
+    "searchUrl": "https://www.cv.ee/et/search?limit=20&offset=0&towns%5B0%5D=312&isHourlySalary=false&isRemoteWork=false&isQuickApply=false",
+    "description": "Tehnilist haridust või varasemat töökogemust mehaaniku, hooldustehniku, seadistaja või sarnasel ametikohal Häid teadmisi mehaanikast, pneumaatikast või tööstusseadmetest Probleemide lahendamise oskust ja tehnilist mõtlemist Valmisolekut töötada vahetustes Kohusetundlikkust, täpsust ja head…"
+  },
+  {
+    "id": "cv.ee:1691869",
+    "url": "https://www.cv.ee/et/vacancy/1691869",
+    "title": "Pearaamatupidaja hulgi- ja jaemüügiettevõttesse",
+    "companyName": "Talentor Estonia",
+    "confidentialCompany": false,
+    "companyUrl": "https://www.cv.ee/et/employer/6605",
+    "locationLabel": "Tallinn",
+    "city": "Tallinn",
+    "region": "Harjumaa",
+    "postalCode": null,
+    "country": "EE",
+    "remote": "hybrid",
+    "employmentType": "full_time",
+    "salaryMin": 2500,
+    "salaryMax": 3500,
+    "salaryCurrency": "EUR",
+    "salaryPeriod": "month",
+    "datePosted": "2026-12-15T18:12:07.000Z",
+    "validThrough": "2027-01-04T23:59:59.999Z",
+    "experienceLevel": null,
+    "industry": "Management",
+    "skills": [],
+    "source": "cv.ee",
+    "sourceId": "1691869",
+    "scrapedAt": "2026-12-16T06:35:59.391Z",
+    "employerId": 6605,
+    "recruitmentAgency": null,
+    "dateRenewed": null,
+    "employmentTypes": [
+      "full_time"
+    ],
+    "workTimes": [
+      "FULL_TIME"
+    ],
+    "categories": [
+      "Management",
+      "Finance and accounting"
+    ],
+    "keywords": [
+      "raamatupidamine",
+      "ERP",
+      "IFRS"
+    ],
+    "languages": [
+      "en",
+      "et"
+    ],
+    "isQuickApply": false,
+    "suitableForRefugees": false,
+    "viewCount": 172,
+    "searchUrl": "https://www.cv.ee/et/search?limit=20&offset=0&towns%5B0%5D=312&isHourlySalary=false&isRemoteWork=false&isQuickApply=false",
+    "description": "vähemalt 5-aastane töökogemus raamatupidamises, sealhulgas vähemalt 2-aastat pearaamatupidajana; kõrgharidus raamatupidamise, rahanduse või majanduse valdkonnas; oskus juhtida raamatupidamisprotsesse iseseisvalt algusest lõpuni ning head teadmised Eesti raamatupidamis- ja maksunõuetest, sealhulgas…"
+  },
+  {
+    "id": "cv.ee:1687320",
+    "url": "https://www.cv.ee/et/vacancy/1687320",
+    "title": "Kaupluse osakonnajuhataja",
+    "companyName": "Decathlon Estonia",
+    "confidentialCompany": false,
+    "companyUrl": "https://www.cv.ee/et/employer/71437",
+    "locationLabel": "Tallinn",
+    "city": "Tallinn",
+    "region": "Harjumaa",
+    "postalCode": null,
+    "country": "EE",
+    "remote": "onsite",
+    "employmentType": "full_time",
+    "salaryMin": 2100,
+    "salaryMax": 2600,
+    "salaryCurrency": "EUR",
+    "salaryPeriod": "month",
+    "datePosted": "2026-12-15T18:00:01.143Z",
+    "validThrough": "2027-01-01T23:59:59.999Z",
+    "experienceLevel": null,
+    "industry": "Retail and wholesale trade",
+    "skills": [],
+    "source": "cv.ee",
+    "sourceId": "1687320",
+    "scrapedAt": "2026-12-16T06:35:59.391Z",
+    "employerId": 71437,
+    "recruitmentAgency": null,
+    "dateRenewed": "2026-12-15T18:00:01.143Z",
+    "employmentTypes": [
+      "full_time"
+    ],
+    "workTimes": [
+      "FULL_TIME"
+    ],
+    "categories": [
+      "Retail and wholesale trade",
+      "Sales"
+    ],
+    "keywords": [],
+    "languages": [
+      "en",
+      "et"
+    ],
+    "isQuickApply": false,
+    "suitableForRefugees": false,
+    "viewCount": 3124,
+    "searchUrl": "https://www.cv.ee/et/search?limit=20&offset=0&towns%5B0%5D=312&isHourlySalary=false&isRemoteWork=false&isQuickApply=false",
+    "description": "Kui sport on Sinu elustiil ja ettevõtlikkus Sinu loomuses – tule juhi omaenda spordiäri ja tiimi Decathlonis! Kas oled mõelnud, mis tunne oleks juhtida spordiäri – valida tooteid, kujundada müügistrateegiat, kasvatada tiimi ja näha oma otsuste reaalset mõju? Decathlonis saad seda teha maailma ühe…"
+  }
+]
